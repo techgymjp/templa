@@ -17,7 +17,7 @@ export default {
   paused: 'En pause',
   resume: 'Reprendre',
   toTitle: 'Accueil',
-  closed: 'C’est la fermeture',
+  closed: 'Fin du service',
   again: 'Rejouer',
   loading: 'Chargement…',
   prepSound: 'Préparation… (sons)',

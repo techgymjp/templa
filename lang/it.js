@@ -27,7 +27,7 @@ export default {
   detail: 'Colore: {color} / Lati: {even} / Interno: {done} / Consistenza: {crisp}',
   leaveAngry: 'Me ne vado!',
   thanks: 'Grazie!',
-  great: 'Croccantissimo!',
+  great: 'Croccante!',
   good: 'Buonissimo!',
   ok: 'Non male.',
   bad: 'Mah, così così…',

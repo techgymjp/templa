@@ -367,3 +367,6 @@ body.native .overlay { padding-bottom: 66px; }
 
 /* 右から左の言語（アラビア語）でも、「+107」などの数字は左から右に並べる */
 .speech .sp-pts, .toast .s, #time, #score { unicode-bidi: isolate; direction: ltr; }
+/* 日本語以外はお客さんのひとことが長くなりやすいので、2 行まで折り返して隣の吹き出しと重ならないようにする */
+html:not([lang="ja"]) .speech .sp-talk { white-space: normal; max-width: 92px; line-height: 1.15; overflow-wrap: break-word; }
+@media (max-width: 640px) { html:not([lang="ja"]) .speech .sp-talk { max-width: 78px; font-size: 14px; } }

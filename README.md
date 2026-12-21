@@ -5,7 +5,7 @@ Three.js（CDN 読み込み）だけで動き、ビルドは不要です。画�
 
 ## 言語
 
-日本語と英語に対応しています。ブラウザの言語設定で自動に選び（日本語以外は英語）、タイトル画面の「日本語 / English」で切り替えられます（選んだ言語は記憶）。URL に `?lang=en` / `?lang=ja` を付けても切り替えられます。英語版の遊び方は [howto.en.html](https://techgymjp.github.io/templa/howto.en.html)。
+15 言語に対応しています（日本語・英語・スペイン語・ポルトガル語・ドイツ語・フランス語・イタリア語・韓国語・中国語（繁体字）・インドネシア語・ロシア語・ベトナム語・トルコ語・タイ語・アラビア語）。端末の言語で自動に選び（対応していない言語は英語）、タイトル画面の言語の一覧で切り替えられます（選んだ言語は記憶）。URL に `?lang=en` などを付けても切り替えられます。アラビア語は右から左に表示します。遊び方のページ（howto.html）も同じ言語で表示します。
 
 ## 遊び方
 
@@ -77,7 +77,7 @@ python3 -m http.server 8000
 構成は techgymjp/jet-fighter の `docs/ANDROID_PORTING.md` と同じです。
 
 - パッケージ名: `jp.techgym.templa`
-- アプリ名: てんぷら職人（英語の端末では Tempura Master）
+- アプリ名: 端末の言語ごとに `android/app/src/main/res/values-<言語>/strings.xml`（日本語は てんぷら職人、対応していない言語は Tempura Master）
 - 縦画面固定・全画面・プレイ中は画面を消さない
 - 戻るボタン: プレイ中は一時停止（一時停止中なら再開）、遊び方ではタイトルへ、タイトル・結果画面ではアプリを終了
 - 別アプリに切り替えると自動で一時停止して音を止める
@@ -116,8 +116,10 @@ cd android && ./gradlew assembleDebug
 ## ファイル構成
 
 - `index.html` — 画面と UI
-- `howto.html` / `howto.en.html` — 遊び方ページ（日本語 / 英語）
-- `js/i18n.js` — 日本語・英語の文言と切り替え
+- `howto.html` — 遊び方ページ（全言語。`howto.en.html` は以前の英語版の URL で、howto.html?lang=en へ転送）
+- `lang/<言語>.js` — 画面の文言（言語ごと）。`lang/index.js` が言語の一覧
+- `js/i18n.js` — 言語の決定と切り替え、文言の読み込み
+- `scripts/check-lang.mjs` — 全言語のキー・差し込み（{n} など）がそろっているか確かめる（`node scripts/check-lang.mjs`）
 - `js/ads.js` / `js/ads-config.js` / `js/build-info.js` — 広告（アプリのみ）、広告のモード、バージョン表示
 - `scripts/build-web.js` — アプリに同梱するファイルを `www/` に作る
 - `android/` — Android プロジェクト（Capacitor）
