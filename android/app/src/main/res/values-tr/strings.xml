@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- ホーム画面に出るアプリ名（端末の言語が tr のとき） -->
+    <string name="app_name">Tempura Ustası</string>
+    <string name="title_activity_main">Tempura Ustası</string>
+</resources>

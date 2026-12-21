@@ -8,6 +8,7 @@ on:
       - 'howto.en.html'
       - 'css/**'
       - 'js/**'
+      - 'lang/**'
       - 'android/**'
       - 'scripts/**'
       - 'package.json'

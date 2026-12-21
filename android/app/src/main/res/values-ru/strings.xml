@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- ホーム画面に出るアプリ名（端末の言語が ru のとき） -->
+    <string name="app_name">Мастер темпуры</string>
+    <string name="title_activity_main">Мастер темпуры</string>
+</resources>

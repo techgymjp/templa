@@ -12,7 +12,7 @@ import { softDot } from './textures.js';
 import { FryAudio } from './audio.js';
 import { iconSVG } from './icons.js';
 import { LOW } from './quality.js';
-import { t, LANG, setLang, applyStatic } from './i18n.js';
+import { t, LANG, LANGS, setLang, applyStatic } from './i18n.js';
 
 applyStatic();
 
@@ -943,10 +943,18 @@ function updateIngredientButtons() {
 }
 
 $('opt-bgm').checked = audio.bgmOn;
-document.querySelectorAll('[data-lang]').forEach(b => {
-  b.classList.toggle('on', b.dataset.lang === LANG);
-  b.addEventListener('click', () => { if (b.dataset.lang !== LANG) setLang(b.dataset.lang); });
-});
+// 言語の切り替え（それぞれの言語名で並べる）
+{
+  const sel = $('lang-select');
+  for (const l of LANGS) {
+    const o = document.createElement('option');
+    o.value = l.code; o.textContent = l.name; o.lang = l.code; if (l.dir) o.dir = l.dir;
+    sel.appendChild(o);
+  }
+  sel.value = LANG;
+  sel.addEventListener('change', () => { if (sel.value !== LANG) setLang(sel.value); });
+  $('howto-link').href = `howto.html?lang=${encodeURIComponent(LANG)}`;
+}
 $('opt-bgm').addEventListener('change', e => {
   audio.bgmOn = e.target.checked;
   store.set('bgm', audio.bgmOn);
@@ -1297,7 +1305,7 @@ document.addEventListener('visibilitychange', () => {
 
 // ---------- アプリの中の遊び方（Web 版は howto.html を開く） ----------
 function openHowto() {
-  $('howto-frame').src = t('howtoHref') + '?embed=1';
+  $('howto-frame').src = `howto.html?embed=1&lang=${encodeURIComponent(LANG)}`;
   showOverlay('howto-app');
 }
 function closeHowto() { $('howto-app').classList.add('hidden'); }

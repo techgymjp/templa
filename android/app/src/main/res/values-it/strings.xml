@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- ホーム画面に出るアプリ名（端末の言語が it のとき） -->
+    <string name="app_name">Maestro Tempura</string>
+    <string name="title_activity_main">Maestro Tempura</string>
+</resources>

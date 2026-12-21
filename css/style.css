@@ -285,19 +285,30 @@ h2 { font-family: var(--font-title); font-weight: 400; font-size: 30px; margin: 
 
 /* 言語の切り替え */
 .lang-switch { text-align: center; margin: 8px 0 0; font-size: 14px; color: #8a6a50; }
-.lang-switch button { background: none; border: none; box-shadow: none; padding: 4px 6px; font-size: 14px; color: #8a6a50; text-decoration: underline; text-underline-offset: 3px; }
-.lang-switch button.on { color: var(--ink); text-decoration: none; font-weight: 700; }
-.lang-switch button:active { transform: none; }
-
-/* 英語表示：筆文字フォントは日本語用なので、英語は丸ゴシックで */
-html[lang="en"] .ing .i-name, html[lang="en"] .g-name, html[lang="en"] .speech .sp-talk,
-html[lang="en"] .toast .c, html[lang="en"] #loading-text { font-family: var(--font-ui); font-weight: 700; letter-spacing: 0; }
-html[lang="en"] .ing .i-name { font-size: 14px; }
-html[lang="en"] h1 { letter-spacing: .02em; }
-@media (max-width: 640px) {
-  html[lang="en"] .ing .i-name { font-size: 12px; }
-  html[lang="en"] h1 { font-size: 34px; }
+.lang-switch select {
+  font: inherit; font-size: 14px; font-weight: 700; color: var(--ink); background: var(--paper-2);
+  border: 2px solid #c8b48c; border-radius: 8px; padding: 4px 8px; max-width: 70vw;
 }
+
+/* 日本語以外：筆文字フォントは日本語用なので、本文の小さい文字は丸ゴシックで */
+html:not([lang="ja"]) .ing .i-name, html:not([lang="ja"]) .g-name, html:not([lang="ja"]) .speech .sp-talk,
+html:not([lang="ja"]) .toast .c, html:not([lang="ja"]) #loading-text { font-family: var(--font-ui); font-weight: 700; letter-spacing: 0; }
+html:not([lang="ja"]) .ing .i-name { font-size: 14px; }
+html:not([lang="ja"]) h1 { letter-spacing: .02em; }
+@media (max-width: 640px) {
+  html:not([lang="ja"]) .ing .i-name { font-size: 12px; }
+  html:not([lang="ja"]) h1 { font-size: 34px; }
+}
+/* 筆文字フォント（Yuji Syuku）にない文字の言語は、見出しもゴシックの太字にする */
+html[lang="ru"] { --font-title: "Zen Maru Gothic", sans-serif; }
+html[lang="vi"] { --font-title: "Noto Sans", sans-serif; --font-ui: "Noto Sans", sans-serif; }
+html[lang="ko"] { --font-title: "Noto Sans KR", sans-serif; --font-ui: "Noto Sans KR", sans-serif; }
+html[lang="zh-TW"] { --font-title: "Noto Sans TC", sans-serif; --font-ui: "Noto Sans TC", sans-serif; }
+html[lang="th"] { --font-title: "Noto Sans Thai", sans-serif; --font-ui: "Zen Maru Gothic", "Noto Sans Thai", sans-serif; }
+html[lang="ar"] { --font-title: "Noto Sans Arabic", sans-serif; --font-ui: "Noto Sans Arabic", "Zen Maru Gothic", sans-serif; }
+:is(html[lang="ru"], html[lang="vi"], html[lang="ko"], html[lang="zh-TW"], html[lang="th"], html[lang="ar"]) :is(h1, h2, #rank, .speech .sp-name, .op b, .ing-card .n) { font-weight: 700; letter-spacing: 0; }
+/* タイ語・アラビア語は上下に長い字があるので、行の高さを少し広げる */
+html[lang="th"] body, html[lang="ar"] body { line-height: 1.45; }
 
 /* 小さいスマホ（iPhone SE など）：具材ボタンの文字が隣とくっつかないように */
 @media (max-width: 380px) {
@@ -353,3 +364,6 @@ body.native .overlay { padding-bottom: 66px; }
 /* Web 版だけ：Android アプリ版へのリンク */
 .store-link { text-align: center; margin: 10px 0 0; }
 .store-link a { display: inline-block; background: #1f1f1f; color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; padding: 7px 14px; border-radius: 10px; }
+
+/* 右から左の言語（アラビア語）でも、「+107」などの数字は左から右に並べる */
+.speech .sp-pts, .toast .s, #time, #score { unicode-bidi: isolate; direction: ltr; }

@@ -5,6 +5,7 @@
   "description": "てんぷら職人 / Tempura Master 天ぷらを揚げる 3D ゲーム（Web / Android）",
   "scripts": {
     "build": "node scripts/build-web.js",
+    "build:app": "node scripts/build-web.js",
     "android:sync": "npm run build && npx cap sync android",
     "android:open": "npx cap open android"
   },

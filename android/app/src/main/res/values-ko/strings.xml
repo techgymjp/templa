@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- ホーム画面に出るアプリ名（端末の言語が ko のとき） -->
+    <string name="app_name">덴푸라 장인</string>
+    <string name="title_activity_main">덴푸라 장인</string>
+</resources>

@@ -40,14 +40,14 @@
       background-image: repeating-linear-gradient(0deg, rgba(120, 90, 50, .04) 0 2px, transparent 2px 6px);
     }
     h1 { font-size: 44px; }
-    .page h2 { text-align: left; font-size: 24px; margin: 26px 0 8px; padding-bottom: 4px; border-bottom: 2px solid #d9c49a; }
+    .page h2 { text-align: start; font-size: 24px; margin: 26px 0 8px; padding-bottom: 4px; border-bottom: 2px solid #d9c49a; }
     p, li { line-height: 1.8; font-size: 15px; }
-    ol, ul { padding-left: 1.3em; margin: 6px 0; }
+    ol, ul { padding-inline-start: 1.3em; margin: 6px 0; }
     em { font-style: normal; color: var(--accent); font-weight: 700; }
     .steps { counter-reset: s; list-style: none; padding: 0; }
-    .steps li { position: relative; padding: 8px 10px 8px 48px; margin: 8px 0; background: var(--paper-2); border-radius: 10px; }
+    .steps li { position: relative; padding-block: 8px; padding-inline: 48px 10px; margin: 8px 0; background: var(--paper-2); border-radius: 10px; }
     .steps li::before {
-      counter-increment: s; content: counter(s); position: absolute; left: 10px; top: 9px;
+      counter-increment: s; content: counter(s); position: absolute; inset-inline-start: 10px; top: 9px;
       width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff;
       display: flex; align-items: center; justify-content: center; font-weight: 700;
     }
@@ -66,11 +66,13 @@
     .ing-card .sides b { font-size: 18px; color: var(--accent); }
     .note { font-size: 13px; color: #6a4a30; background: var(--paper-2); border-radius: 8px; padding: 6px 10px; }
     table { width: 100%; border-collapse: collapse; font-size: 14px; }
-    td, th { padding: 6px 8px; border-bottom: 1px dashed #c8b48c; text-align: left; vertical-align: top; }
+    td, th { padding: 6px 8px; border-bottom: 1px dashed #c8b48c; text-align: start; vertical-align: top; }
     th { white-space: nowrap; }
     .back { display: flex; gap: 10px; justify-content: center; margin-top: 24px; flex-wrap: wrap; }
-    .top-back { margin: 0 0 12px; display: flex; justify-content: space-between; align-items: center; }
-    .lang-link { color: var(--paper); font-weight: 700; }
+    .top-back { margin: 0 0 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .top-back .btn { white-space: nowrap; }
+    .top-back .lang-select { min-width: 0; flex: 0 1 auto; }
+    .lang-select { font: inherit; font-size: 14px; font-weight: 700; color: var(--ink); background: var(--paper); border: 2px solid var(--ink); border-radius: 8px; padding: 5px 8px; max-width: 45vw; }
     .embed .top-back, .embed .back { display: none; }
     .embed body { padding: 8px 6px 16px; background: transparent; }
     @media (max-width: 640px) {
@@ -81,90 +83,60 @@
 </head>
 <body>
   <main>
-    <p class="top-back"><a class="btn" href="./?lang=ja">← ゲームに戻る</a> <a class="lang-link" href="howto.en.html">English</a></p>
-    <div class="page">
-      <h1>遊び方</h1>
-      <p class="sub">お客さんの注文どおりに、天ぷらを「カラッと」揚げてお出ししよう。</p>
-
-      <h2>ゲームの流れ</h2>
-      <ol class="steps">
-        <li>カウンターのお客さんが、<em>具材の絵の吹き出し</em>で注文します。</li>
-        <li>画面下の具材ボタンを押すと、衣をくぐらせて銅鍋に入ります。</li>
-        <li>揚げている途中で、天ぷらを<em>タップして裏返し</em>ます。</li>
-        <li>揚がったら、天ぷらを<em>右の網までドラッグ</em>して引き上げます。</li>
-        <li>網で油が切れると、注文したお客さんの器へ自動で運ばれます。</li>
-      </ol>
-      <p>営業時間は 2 分 30 秒。終わると売上と腕前の称号が出ます。</p>
-
-      <h2>操作</h2>
-      <div class="ops">
-        <div class="op"><b>具材を入れる</b>画面下の具材ボタンを押す（パソコンはキーボードの 1〜0 でも可）。鍋には同時に 6 個まで入ります。</div>
-        <div class="op"><b>裏返す</b>鍋の天ぷらをタップ（クリック）。ラベルに「↻」が付きます。</div>
-        <div class="op"><b>引き上げる</b>鍋の天ぷらを押したまま、右の網までドラッグして離す。鍋の中で離すと油に戻ります。</div>
-        <div class="op"><b>視点を変える</b>営業は鍋のアップから始まります。スマホは2本指で拡大・縮小、1本指のドラッグで視点を回せます。パソコンはホイールで拡大・縮小、ドラッグで回転。引くとお客さん全員が見えます。</div>
-        <div class="op"><b>一時停止</b>左上の「❚❚」ボタン。</div>
-      </div>
-
-      <h2>揚げ時間ガイド（営業ごとに、各具材の1回目）</h2>
-      <p>営業のたびに、各具材の<em>1回目</em>を揚げている間は、画面の端（パソコンは左端、スマホは具材ボタンの上）に<em>揚げ時間ガイド</em>が出ます。「えびは8秒で返して、15秒で上げる」といった目安を覚えるためのものです。</p>
-      <ul>
-        <li>今の秒数と、「返す」「上げる」の秒数の目盛りが出ます。</li>
-        <li>返す秒数になると<em>「今だ！タップで返す」</em>、上げる秒数になると<em>「上げどき！網へドラッグ」</em>と光ります。</li>
-        <li>網に上げると、その営業ではその具材のガイドは出なくなります。次の営業ではまた1回目に出ます（職人モードでは出ません）。</li>
-      </ul>
-
-      <h2>揚げ頃の見極め</h2>
-      <div class="signs">
-        <div class="sign"><b>泡と湯気</b>入れた直後は大きな泡が激しく出て、湯気もたくさん立ちます。水分が抜けると泡が細かく少なくなり、湯気も減ります。</div>
-        <div class="sign"><b>音</b>「ジュワー」という低い音から、「チリチリ」という高く軽い音に変わったら揚げ頃。</div>
-        <div class="sign"><b>色</b>白い衣が、薄いきつね色からきつね色へ。濃い茶色は揚げすぎです。</div>
-        <div class="sign"><b>裏返し</b>油に浸かった面だけが早く色づきます。途中で一度返して、両面をそろえましょう。</div>
-      </div>
-
-      <h2>採点</h2>
-      <table>
-        <tr><th>揚げ色</th><td>両面がきつね色なら高得点。片面だけ濃い・白いと減点。</td></tr>
-        <tr><th>火の通り</th><td>早すぎると中が生、遅すぎると固くなります。</td></tr>
-        <tr><th>食感</th><td>鍋に入れすぎると油温が下がり、ベチャッと油っぽくなります。</td></tr>
-        <tr><th>早さ</th><td>お客さんを待たせないほどボーナス。待てる時間は具材によって約26〜44秒（えびなら約34秒）で、過ぎると帰ってしまいます（吹き出しが赤く揺れたら急いで）。</td></tr>
-        <tr><th>揚げたて</th><td>網に置きっぱなしにすると衣がしんなりして点が下がります。</td></tr>
-      </table>
-
-      <h2>具材ごとの理想の揚げ時間（片面ずつ）</h2>
-      <p><b>1面目</b>＝鍋に入れてから返すまで、<b>2面目</b>＝返してから網に上げるまで。鍋の天ぷらのラベルに出る秒数（入れてからの経過時間）を目安にしてください。</p>
-      <p class="note">入れた直後は具材の水分が多く色づきにくいので、1面目を少し長めにすると両面がそろいます。鍋にたくさん入れると油温が下がり、少し長めにかかります。</p>
-      <div class="ings" id="ings"></div>
-
-      <h2>コツ</h2>
-      <ul>
-        <li>返すのは一度だけ。1面目を少し長めに揚げてから返すと、両面がきれいにそろいます。</li>
-        <li>職人モードでは秒数が出ないので、泡と音で見極めましょう。</li>
-        <li>時間のかかるかき揚げ・れんこん・穴子は、早めに入れておきましょう。</li>
-        <li>鍋に一度にたくさん入れると油温が下がります。3〜4 個までがおすすめ。</li>
-        <li>注文のない具材を揚げても、あとから来た同じ注文に出せます（ただし時間がたつとしんなり）。</li>
-      </ul>
-
-      <h2>設定</h2>
-      <ul>
-        <li><b>職人モード</b>：揚げ時間の表示を隠すかわりに、得点が 1.3 倍になります。タイトル画面で選べます。</li>
-        <li><b>BGM</b>：J.S.バッハ「平均律クラヴィーア曲集 第1巻 前奏曲 ハ長調」。タイトル画面でオン・オフできます。</li>
-      </ul>
-
-      <div class="back"><a class="btn" href="./?lang=ja">ゲームに戻る</a></div>
+    <p class="top-back"><a class="btn" id="back-top" href="./">← ゲームに戻る</a> <select id="lang-select" class="lang-select" aria-label="Language"></select></p>
+    <div class="page" id="page">
+      <h1 id="h1">遊び方</h1>
+      <noscript><p>JavaScript を有効にしてください。 / Please enable JavaScript.</p></noscript>
     </div>
   </main>
   <script type="module">
+    // 文言は lang/<言語>.js の howto にある。ここでは並べるだけ
     import { iconSVG } from './js/icons.js';
+    import { LANG, LANGS, setLang, howtoText, applyLangAttrs } from './js/i18n.js';
+    applyLangAttrs();
+    const H = howtoText();
+    const fill = (s, n) => s.replace('{n}', n);
     // 片面ずつの理想の揚げ時間（ゲームと同じ計算式で、1個だけ揚げたときに最高点になる時刻から求めた目安）
-    // [キー, 名前, 1面目（入れてから返すまで）, 2面目（返してから上げるまで）]
-    const list = [
-      ['hotate', 'ほたて', 5, 5], ['kaki', '牡蠣', 6, 5], ['anago', '穴子', 11, 8], ['ebi', 'えび', 8, 7], ['kisu', 'きす', 6, 6],
-      ['nasu', 'なす', 8, 8], ['shishito', 'ししとう', 4, 3], ['renkon', 'れんこん', 10, 8], ['maitake', 'まいたけ', 5, 5], ['kakiage', 'かき揚げ', 13, 10],
+    // [キー, 1面目（入れてから返すまで）, 2面目（返してから上げるまで）]
+    const times = [
+      ['hotate', 5, 5], ['kaki', 6, 5], ['anago', 11, 8], ['ebi', 8, 7], ['kisu', 6, 6],
+      ['nasu', 8, 8], ['shishito', 4, 3], ['renkon', 10, 8], ['maitake', 5, 5], ['kakiage', 13, 10],
     ];
-    document.getElementById('ings').innerHTML = list.map(([k, n, s1, s2]) =>
-      `<div class="ing-card">${iconSVG(k, 64)}<div class="n">${n}</div>
-        <div class="sides"><span>1面目 <b>${s1}</b>秒</span><span>2面目 <b>${s2}</b>秒</span></div>
-        <div class="t">合計 約${s1 + s2}秒</div></div>`).join('');
+    const li = (a) => a.map(x => `<li>${x}</li>`).join('');
+    document.getElementById('page').innerHTML = `
+      <h1>${H.h1}</h1>
+      <p class="sub">${H.sub}</p>
+      <h2>${H.flowH}</h2>
+      <ol class="steps">${li(H.flow)}</ol>
+      <p>${H.flowNote}</p>
+      <h2>${H.opsH}</h2>
+      <div class="ops">${H.ops.map(([b, x]) => `<div class="op"><b>${b}</b>${x}</div>`).join('')}</div>
+      <h2>${H.guideH}</h2>
+      <p>${H.guideP}</p>
+      <ul>${li(H.guideList)}</ul>
+      <h2>${H.signsH}</h2>
+      <div class="signs">${H.signs.map(([b, x]) => `<div class="sign"><b>${b}</b>${x}</div>`).join('')}</div>
+      <h2>${H.scoreH}</h2>
+      <table>${H.score.map(([th, td]) => `<tr><th>${th}</th><td>${td}</td></tr>`).join('')}</table>
+      <h2>${H.timesH}</h2>
+      <p>${H.timesP}</p>
+      <p class="note">${H.timesNote}</p>
+      <div class="ings">${times.map(([k, s1, s2]) => `<div class="ing-card">${iconSVG(k, 64)}<div class="n">${H.names[k]}</div>
+        <div class="sides"><span>${fill(H.side1, s1)}</span><span>${fill(H.side2, s2)}</span></div>
+        <div class="t">${fill(H.total, s1 + s2)}</div></div>`).join('')}</div>
+      <h2>${H.tipsH}</h2>
+      <ul>${li(H.tips)}</ul>
+      <h2>${H.settingsH}</h2>
+      <ul>${H.settings.map(([b, x]) => `<li><b>${b}</b>：${x}</li>`.replace('：', LANG === 'ja' || LANG === 'zh-TW' ? '：' : ': ')).join('')}</ul>
+      <div class="back"><a class="btn" href="./?lang=${LANG}">${H.backBottom}</a></div>`;
+    document.title = H.pageTitle;
+    document.querySelector('meta[name="description"]').content = H.desc;
+    const back = document.getElementById('back-top');
+    back.textContent = H.back; back.href = `./?lang=${LANG}`;
+    const sel = document.getElementById('lang-select');
+    for (const l of LANGS) { const o = document.createElement('option'); o.value = l.code; o.textContent = l.name; o.lang = l.code; sel.appendChild(o); }
+    sel.value = LANG;
+    sel.addEventListener('change', () => setLang(sel.value));
   </script>
 </body>
 </html>
