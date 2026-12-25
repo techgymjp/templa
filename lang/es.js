@@ -54,7 +54,7 @@ export default {
   redoLoading: 'Cargando el anuncio…',
   redoFail: 'No se pudo cargar el anuncio',
   rRedo: 'Repeticiones', uTimes: '',
-  shareText: '¡Saqué {score} en Maestro Tempura y llegué al rango “{rank}”! Calidad promedio {avg} #TempuraMaster',
+  shareText: '¡Saqué {score} en Maestro Tempura y llegué al rango “{rank}”! Calidad promedio {avg} #TempuraMaster #techgym',
   shareTitle: 'Maestro Tempura',
   sFlipIn: 'voltea en {n}s', sFlipNow: '¡Voltea ya!', sFlipLate: '¡Voltea!', sLiftIn: 'saca en {n}s', sLiftNow: '¡Sácalo ya!', sLiftLate: '¡Sácalo!',
   warnFull: 'La olla está llena. Saca primero los que ya están listos',

@@ -55,7 +55,7 @@ export default {
   redoLoading: 'Reklam yükleniyor…',
   redoFail: 'Reklam yüklenemedi',
   rRedo: 'Yeniden', uTimes: '',
-  shareText: 'Tempura Ustası’nda {score} puan topladım ve “{rank}” rütbesini kazandım! Ortalama kalite {avg} #TempuraMaster',
+  shareText: 'Tempura Ustası’nda {score} puan topladım ve “{rank}” rütbesini kazandım! Ortalama kalite {avg} #TempuraMaster #techgym',
   shareTitle: 'Tempura Ustası',
   sFlipIn: 'çevir: {n}sn', sFlipNow: 'Şimdi çevir!', sFlipLate: 'Çevir!', sLiftIn: 'çıkar: {n}sn', sLiftNow: 'Şimdi çıkar!', sLiftLate: 'Çıkar!',
   warnFull: 'Tencere dolu. Önce pişenleri çıkar',

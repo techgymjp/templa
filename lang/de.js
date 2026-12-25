@@ -55,7 +55,7 @@ export default {
   redoLoading: 'Werbung wird geladen …',
   redoFail: 'Werbung konnte nicht geladen werden',
   rRedo: 'Neu frittiert', uTimes: '',
-  shareText: 'Ich habe {score} Punkte in Tempura-Meister geholt und den Rang „{rank}“ erreicht! Ø Qualität {avg} #TempuraMaster',
+  shareText: 'Ich habe {score} Punkte in Tempura-Meister geholt und den Rang „{rank}“ erreicht! Ø Qualität {avg} #TempuraMaster #techgym',
   shareTitle: 'Tempura-Meister',
   sFlipIn: 'wenden in {n}s', sFlipNow: 'Jetzt wenden!', sFlipLate: 'Wenden!', sLiftIn: 'raus in {n}s', sLiftNow: 'Jetzt raus!', sLiftLate: 'Raus!',
   warnFull: 'Der Topf ist voll. Nimm erst die fertigen Stücke raus',

@@ -1209,11 +1209,14 @@ async function startGame(mode) {
 }
 
 // 結果のシェア：スマホは端末のシェア機能、PC などは X の投稿画面
-const SHARE_URL = 'https://techgym.jp/column/claude-code-game-tempura/';
+const SHARE_URL = 'https://techgymjp.github.io/templa/';
 let lastResult = null;
 async function shareResult() {
   if (!lastResult) return;
-  const text = t('shareText', lastResult) + (lastResult.redo ? t('shareRedo', { n: lastResult.redo }) : '');
+  // やり直しの回数は、文の終わり（ハッシュタグの前）に入れる
+  const body = t('shareText', lastResult), redo = lastResult.redo ? t('shareRedo', { n: lastResult.redo }) : '';
+  const tag = body.search(/\s#/);
+  const text = tag < 0 ? body + redo : body.slice(0, tag) + redo + body.slice(tag);
   const nativeShare = plugin('Share');
   if (nativeShare) {
     try { await nativeShare.share({ title: t('shareTitle'), text, url: SHARE_URL, dialogTitle: t('shareDialog') }); } catch (e) { /* キャンセル */ }

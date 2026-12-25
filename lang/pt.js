@@ -54,7 +54,7 @@ export default {
   redoLoading: 'Carregando o anúncio…',
   redoFail: 'Não foi possível carregar o anúncio',
   rRedo: 'Refeitos', uTimes: '',
-  shareText: 'Fiz {score} no Mestre Tempura e cheguei ao nível “{rank}”! Qualidade média {avg} #TempuraMaster',
+  shareText: 'Fiz {score} no Mestre Tempura e cheguei ao nível “{rank}”! Qualidade média {avg} #TempuraMaster #techgym',
   shareTitle: 'Mestre Tempura',
   sFlipIn: 'vire em {n}s', sFlipNow: 'Vire já!', sFlipLate: 'Vire!', sLiftIn: 'tire em {n}s', sLiftNow: 'Tire já!', sLiftLate: 'Tire!',
   warnFull: 'A panela está cheia. Tire primeiro os que já estão prontos',

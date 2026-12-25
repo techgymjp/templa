@@ -55,7 +55,7 @@ export default {
   redoLoading: 'Chargement de la pub…',
   redoFail: 'Impossible de charger la pub',
   rRedo: 'Refaits', uTimes: '',
-  shareText: 'J’ai fait {score} à Maître Tempura et obtenu le rang « {rank} » ! Qualité moyenne {avg} #TempuraMaster',
+  shareText: 'J’ai fait {score} à Maître Tempura et obtenu le rang « {rank} » ! Qualité moyenne {avg} #TempuraMaster #techgym',
   shareTitle: 'Maître Tempura',
   sFlipIn: 'retourner {n}s', sFlipNow: 'Retourne-le !', sFlipLate: 'Retourne !', sLiftIn: 'retirer {n}s', sLiftNow: 'Retire-le !', sLiftLate: 'Retire !',
   warnFull: 'La casserole est pleine. Retire d’abord ce qui est cuit',

@@ -54,7 +54,7 @@ export default {
   redoLoading: 'Загрузка рекламы…',
   redoFail: 'Не удалось загрузить рекламу',
   rRedo: 'Переделки', uTimes: '',
-  shareText: 'Мой результат в «Мастере темпуры» — {score} очк. и звание «{rank}»! Среднее качество {avg} #TempuraMaster',
+  shareText: 'Мой результат в «Мастере темпуры» — {score} очк. и звание «{rank}»! Среднее качество {avg} #TempuraMaster #techgym',
   shareTitle: 'Мастер темпуры',
   sFlipIn: 'перев. {n} с', sFlipNow: 'Переверни!', sFlipLate: 'Переверни же!', sLiftIn: 'достать {n} с', sLiftNow: 'Доставай!', sLiftLate: 'Доставай же!',
   warnFull: 'Кастрюля полная. Сначала достань готовые',

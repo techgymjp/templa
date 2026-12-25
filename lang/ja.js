@@ -55,7 +55,7 @@ export default {
   redoLoading: '広告を読み込み中…',
   redoFail: '広告を読み込めませんでした',
   rRedo: 'やり直し', uTimes: '回',
-  shareText: '「てんぷら職人」で売上{score}点、称号「{rank}」！平均の出来{avg}点 #てんぷら職人',
+  shareText: '「てんぷら職人」で売上{score}点、称号「{rank}」！平均の出来{avg}点 #てんぷら職人 #techgym',
   shareTitle: 'てんぷら職人',
   sFlipIn: 'あと{n}秒→返す', sFlipNow: '今！返す', sFlipLate: '返して！', sLiftIn: 'あと{n}秒→上げる', sLiftNow: '今！上げる', sLiftLate: '上げて！',
   warnFull: '鍋がいっぱい。揚がったものから網に上げよう',

@@ -54,7 +54,7 @@ export default {
   redoLoading: '廣告載入中…',
   redoFail: '廣告載入失敗',
   rRedo: '重炸', uTimes: '次',
-  shareText: '我在《天婦羅職人》拿到營業額{score}分，獲得稱號「{rank}」！平均品質{avg}分 #TempuraMaster',
+  shareText: '我在《天婦羅職人》拿到營業額{score}分，獲得稱號「{rank}」！平均品質{avg}分 #TempuraMaster #techgym',
   shareTitle: '天婦羅職人',
   sFlipIn: '{n}秒→翻面', sFlipNow: '快翻面！', sFlipLate: '翻面！', sLiftIn: '{n}秒→起鍋', sLiftNow: '快起鍋！', sLiftLate: '起鍋！',
   warnFull: '鍋子滿了，先把炸好的撈起來吧',

@@ -54,7 +54,7 @@ export default {
   redoLoading: '광고를 불러오는 중…',
   redoFail: '광고를 불러오지 못했어요',
   rRedo: '다시 튀김', uTimes: '회',
-  shareText: '「덴푸라 장인」에서 매출 {score}점, 칭호 「{rank}」 획득! 평균 완성도 {avg}점 #TempuraMaster',
+  shareText: '「덴푸라 장인」에서 매출 {score}점, 칭호 「{rank}」 획득! 평균 완성도 {avg}점 #TempuraMaster #techgym',
   shareTitle: '덴푸라 장인',
   sFlipIn: '{n}초→뒤집기', sFlipNow: '지금 뒤집기!', sFlipLate: '뒤집어요!', sLiftIn: '{n}초→건지기', sLiftNow: '지금 건지기!', sLiftLate: '건져요!',
   warnFull: '냄비가 꽉 찼어요. 다 튀겨진 것부터 건져요',

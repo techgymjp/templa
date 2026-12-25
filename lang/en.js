@@ -55,7 +55,7 @@ export default {
   redoLoading: 'Loading the ad…',
   redoFail: 'Could not load the ad',
   rRedo: 'Redos', uTimes: '',
-  shareText: 'I scored {score} in Tempura Master and earned the rank “{rank}”! Average quality {avg} #TempuraMaster',
+  shareText: 'I scored {score} in Tempura Master and earned the rank “{rank}”! Average quality {avg} #TempuraMaster #techgym',
   shareTitle: 'Tempura Master',
   sFlipIn: 'flip in {n}s', sFlipNow: 'Flip now!', sFlipLate: 'Flip!', sLiftIn: 'lift in {n}s', sLiftNow: 'Lift now!', sLiftLate: 'Lift!',
   warnFull: 'The pot is full. Lift the finished ones first',

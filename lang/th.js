@@ -54,7 +54,7 @@ export default {
   redoLoading: 'กำลังโหลดโฆษณา…',
   redoFail: 'โหลดโฆษณาไม่สำเร็จ',
   rRedo: 'ทอดใหม่', uTimes: 'ครั้ง',
-  shareText: 'ฉันทำยอดขายได้ {score} คะแนนในเกม "เชฟเทมปุระ" ได้ฉายา "{rank}"! คุณภาพเฉลี่ย {avg} #TempuraMaster',
+  shareText: 'ฉันทำยอดขายได้ {score} คะแนนในเกม "เชฟเทมปุระ" ได้ฉายา "{rank}"! คุณภาพเฉลี่ย {avg} #TempuraMaster #techgym',
   shareTitle: 'เชฟเทมปุระ',
   sFlipIn: 'พลิกใน {n} วิ', sFlipNow: 'พลิกเลย!', sFlipLate: 'พลิก!', sLiftIn: 'ตักใน {n} วิ', sLiftNow: 'ตักเลย!', sLiftLate: 'ตัก!',
   warnFull: 'กระทะเต็มแล้ว ตักชิ้นที่สุกขึ้นก่อนนะ',

@@ -54,7 +54,7 @@ export default {
   redoLoading: 'جارٍ تحميل الإعلان…',
   redoFail: 'تعذّر تحميل الإعلان',
   rRedo: 'مرات الإعادة', uTimes: '',
-  shareText: 'حققتُ {score} نقطة في خبير التمبورا ونلت لقب «{rank}»! متوسط الجودة {avg} #TempuraMaster',
+  shareText: 'حققتُ {score} نقطة في خبير التمبورا ونلت لقب «{rank}»! متوسط الجودة {avg} #TempuraMaster #techgym',
   shareTitle: 'خبير التمبورا',
   sFlipIn: 'قلب بعد {n} ث', sFlipNow: 'اقلبها الآن!', sFlipLate: 'اقلبها!', sLiftIn: 'رفع بعد {n} ث', sLiftNow: 'ارفعها الآن!', sLiftLate: 'ارفعها!',
   warnFull: 'القدر ممتلئ. ارفع القطع الجاهزة أولًا',

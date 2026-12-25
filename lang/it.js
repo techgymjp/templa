@@ -54,7 +54,7 @@ export default {
   redoLoading: 'Caricamento del video…',
   redoFail: 'Impossibile caricare il video',
   rRedo: 'Rifatti', uTimes: '',
-  shareText: 'Ho fatto {score} a Maestro Tempura e ho ottenuto il grado «{rank}»! Qualità media {avg} #TempuraMaster',
+  shareText: 'Ho fatto {score} a Maestro Tempura e ho ottenuto il grado «{rank}»! Qualità media {avg} #TempuraMaster #techgym',
   shareTitle: 'Maestro Tempura',
   sFlipIn: 'gira tra {n}s', sFlipNow: 'Gira ora!', sFlipLate: 'Gira!', sLiftIn: 'togli tra {n}s', sLiftNow: 'Togli ora!', sLiftLate: 'Togli!',
   warnFull: 'La pentola è piena. Togli prima quelli pronti',

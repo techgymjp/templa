@@ -54,7 +54,7 @@ export default {
   redoLoading: 'Memuat iklan…',
   redoFail: 'Iklan gagal dimuat',
   rRedo: 'Goreng ulang', uTimes: 'x',
-  shareText: 'Aku dapat {score} poin di Ahli Tempura dan meraih gelar “{rank}”! Rata-rata kualitas {avg} #TempuraMaster',
+  shareText: 'Aku dapat {score} poin di Ahli Tempura dan meraih gelar “{rank}”! Rata-rata kualitas {avg} #TempuraMaster #techgym',
   shareTitle: 'Ahli Tempura',
   sFlipIn: 'balik {n} dtk', sFlipNow: 'Balik!', sFlipLate: 'Balik cepat!', sLiftIn: 'angkat {n} dtk', sLiftNow: 'Angkat!', sLiftLate: 'Angkat cepat!',
   warnFull: 'Wajan penuh. Angkat yang sudah matang dulu',

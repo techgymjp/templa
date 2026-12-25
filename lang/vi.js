@@ -54,7 +54,7 @@ export default {
   redoLoading: 'Đang tải quảng cáo…',
   redoFail: 'Không tải được quảng cáo',
   rRedo: 'Chiên lại', uTimes: 'lần',
-  shareText: 'Mình đạt {score} điểm trong Đầu bếp Tempura và nhận danh hiệu “{rank}”! Chất lượng trung bình {avg} #TempuraMaster',
+  shareText: 'Mình đạt {score} điểm trong Đầu bếp Tempura và nhận danh hiệu “{rank}”! Chất lượng trung bình {avg} #TempuraMaster #techgym',
   shareTitle: 'Đầu bếp Tempura',
   sFlipIn: 'lật sau {n}s', sFlipNow: 'Lật ngay!', sFlipLate: 'Lật đi!', sLiftIn: 'vớt sau {n}s', sLiftNow: 'Vớt ngay!', sLiftLate: 'Vớt đi!',
   warnFull: 'Chảo đầy rồi. Vớt những miếng đã chín trước',
